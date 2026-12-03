@@ -2,6 +2,8 @@
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
+# Licence: 0BSD (LICENSE; LICENSE.md says what each part asks, D21). No `license` key and no licence classifier yet:
+# the PEP 639 `license = "0BSD"` string needs setuptools>=77, and this build asks only for setuptools>=68.
 [project]
 name = "plugin-platform-mariadb"
 version = "0.1.0"  # the plugin's own release (CHANGELOG.md); the app shows it on the Plugins view
